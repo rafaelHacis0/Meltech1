@@ -197,7 +197,6 @@ Participante 6</textarea>
 
   function refresh(){
     names = getNames();
-    countEl.textContent = names.length + (names.length === 1 ? " participante" : " participantes");
     var p = prizeEl.value.trim();
     document.getElementById("prizeLine").textContent = "Brinde: " + (p || "a definir");
     spinBtn.disabled = hub.disabled = spinning || names.length < 2;
